@@ -9830,5 +9830,29 @@
     "link": "https://www.shawfest.com/",
     "location": "Niagara-on-the-Lake, ON",
     "description": "Shaw Festival staging of Carol Ann Duffy's adaptation of the Brothers Grimm fairy tales, across the border in Ontario (passport needed)."
+  },
+  {
+    "title": "From Discovery to Impact: Building Science, Translating Therapies and Navigating Drug Development",
+    "date": "2027-01-13",
+    "category": "biotech-longevity",
+    "link": "https://upstate.campuslabs.com/engage/event/12999519",
+    "location": "Syracuse, NY",
+    "description": "Symposium at Upstate Medical University with biotech entrepreneurs and clinical researchers on turning discoveries into therapies."
+  },
+  {
+    "title": "Arsenic and Old Lace (Shaw Festival)",
+    "date": "2027-03-31",
+    "category": "theatre",
+    "link": "https://media.shawfest.com/media/releases/files/2026/260825_-_Shaw_Festival_Release_-_2027_Season_Announcement.pdf",
+    "location": "Niagara-on-the-Lake, ON",
+    "description": "The Shaw Festival's 65th season opens with Joseph Kesselring's classic dark comedy about murderous aunts; across the Canadian border."
+  },
+  {
+    "title": "The Misanthrope (NT Live at The Little Theatre)",
+    "date": "2026-12-06",
+    "category": "theatre",
+    "link": "https://thelittle.org/misanthrope-ntlive/",
+    "location": "Rochester, NY",
+    "description": "National Theatre Live screening of Molière's dark comedy, starring Sandra Oh, filmed live on the National Theatre stage."
   }
 ]
