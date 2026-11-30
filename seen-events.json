@@ -9854,5 +9854,45 @@
     "link": "https://thelittle.org/misanthrope-ntlive/",
     "location": "Rochester, NY",
     "description": "National Theatre Live screening of Molière's dark comedy, starring Sandra Oh, filmed live on the National Theatre stage."
+  },
+  {
+    "title": "Arc of Monroe Art Show and Bookfair",
+    "date": "2026-12-04",
+    "category": "literary-booktok",
+    "link": "https://stores.barnesandnoble.com/event/9780062226398-0",
+    "location": "Rochester, NY",
+    "description": "Barnes & Noble bookfair fundraiser for the Arc of Monroe with client artwork, carols, and an evening reception."
+  },
+  {
+    "title": "Yuletide Monsters",
+    "date": "2026-12-08",
+    "category": "paranormal-events",
+    "link": "https://www.amandarwoomer.com/upcoming-events",
+    "location": "Kenmore, NY",
+    "description": "Library talk by author Amanda R. Woomer on the monsters and folklore of the Yuletide season."
+  },
+  {
+    "title": "Book Signing with Randi and Nic Minetor",
+    "date": "2026-12-12",
+    "category": "literary-booktok",
+    "link": "https://stayhappening.com/e/book-signing-with-randi-and-nic-minetor-E2IT0248E4V",
+    "location": "Rochester, NY",
+    "description": "Book signing at The Bird House with the Minetors, authors of Rochester hiking and backyard birding guides."
+  },
+  {
+    "title": "A Very Frightful Victorian Christmas",
+    "date": "2026-12-16",
+    "category": "paranormal-events",
+    "link": "https://www.amandarwoomer.com/upcoming-events",
+    "location": "Buffalo, NY",
+    "description": "Author Amanda R. Woomer presents a talk on Victorian Christmas ghost stories and frightful holiday folklore."
+  },
+  {
+    "title": "Indiana Jones and the Last Crusade",
+    "date": "2026-12-30",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/event/film-screenings-member-events/indiana-jones-and-last-crusade-dcp-free-members",
+    "location": "Rochester, NY",
+    "description": "Dryden Theatre screens Indiana Jones and the Last Crusade as part of its 45th-anniversary series, free for members."
   }
 ]
