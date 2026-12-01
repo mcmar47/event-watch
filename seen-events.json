@@ -9894,5 +9894,53 @@
     "link": "https://www.eastman.org/event/film-screenings-member-events/indiana-jones-and-last-crusade-dcp-free-members",
     "location": "Rochester, NY",
     "description": "Dryden Theatre screens Indiana Jones and the Last Crusade as part of its 45th-anniversary series, free for members."
+  },
+  {
+    "title": "Jennifer E. Smith + Lauren Graham: Rabbit Rabbit",
+    "date": "2026-12-15",
+    "category": "literary-booktok",
+    "link": "https://www.eventbrite.com/e/jennifer-e-smith-lauren-graham-rabbit-rabbit-tickets-2003791951668",
+    "location": "New York, NY",
+    "description": "Release event at the Strand with novelist Jennifer E. Smith discussing her new book Rabbit Rabbit, in conversation with actress and author Lauren Graham."
+  },
+  {
+    "title": "Ed Halter + Elvia Wilk: Lives of Eminent Sorcerers",
+    "date": "2026-12-09",
+    "category": "literary-booktok",
+    "link": "https://www.strandbooks.com/ed-halter-elvia-wilk-lives-of-eminent-sorcerers.html",
+    "location": "New York, NY",
+    "description": "Strand release event for Ed Halter's debut fiction Lives of Eminent Sorcerers, in conversation with e-flux journal editor Elvia Wilk."
+  },
+  {
+    "title": "Comic Strips and Kimchi: Cooking Korean Food Made Easy with Robin Ha",
+    "date": "2026-12-10",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual author talk with bestselling cartoonist Robin Ha on cooking Korean food, hosted by the Rochester Public Library's author series."
+  },
+  {
+    "title": "Myths, Maps, and Matter: A History of the Moon with Matthew Shindell",
+    "date": "2026-12-15",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual talk with Smithsonian curator Matthew Shindell on the cultural and scientific history of the Moon."
+  },
+  {
+    "title": "Wild Wings Inc. Bookfair",
+    "date": "2026-12-12",
+    "category": "literary-booktok",
+    "link": "https://stores.barnesandnoble.com/event/9780062226401-0",
+    "location": "Rochester, NY",
+    "description": "Bookfair fundraiser at Barnes & Noble Pittsford with rehabilitated birds of prey on hand; mention Wild Wings at checkout to donate a share of sales."
+  },
+  {
+    "title": "Finger Lakes Science and Technology Showcase",
+    "date": "2027-04-22",
+    "category": "biotech-longevity",
+    "link": "https://www.rochester.edu/coe/finger-lakes-science-and-technology-showcase/",
+    "location": "Rochester, NY",
+    "description": "Annual showcase at the Memorial Art Gallery where Rochester-area researchers and companies present work in biotech, AI, and emerging technology."
   }
 ]
