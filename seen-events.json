@@ -9942,5 +9942,69 @@
     "link": "https://www.rochester.edu/coe/finger-lakes-science-and-technology-showcase/",
     "location": "Rochester, NY",
     "description": "Annual showcase at the Memorial Art Gallery where Rochester-area researchers and companies present work in biotech, AI, and emerging technology."
+  },
+  {
+    "title": "The Winter Hearth (Lit Night & Saratoga Book Festival)",
+    "date": "2027-01-19",
+    "category": "literary-booktok",
+    "link": "https://litnightsaratoga.com/winter-2027-fundraiser",
+    "location": "Saratoga Springs, NY",
+    "description": "Winter literary evening with live music, poetry readings, Icelandic storytelling, and a communal art installation."
+  },
+  {
+    "title": "Nicole Dennis-Benn on Black Gold with Marlon James",
+    "date": "2027-01-12",
+    "category": "literary-booktok",
+    "link": "https://centerforfiction.org/event/the-center-for-fiction-presents-nicole-dennis-benn-on-black-gold-with-marlon-james/",
+    "location": "New York, NY",
+    "description": "Book launch for Nicole Dennis-Benn's novel Black Gold, in conversation with Booker winner Marlon James."
+  },
+  {
+    "title": "Ayana Mathis: Vassar Writer-in-Residence",
+    "date": "2027-02-03",
+    "category": "literary-booktok",
+    "link": "https://www.vassar.edu/news/events/vassars-2027-writer-residence",
+    "location": "Poughkeepsie, NY",
+    "description": "Free public reading and talk with novelist Ayana Mathis, author of The Twelve Tribes of Hattie."
+  },
+  {
+    "title": "Book Launch: Pennybottom's Academy for Wayward Dogs",
+    "date": "2027-01-28",
+    "category": "literary-booktok",
+    "link": "https://www.visitrochester.com/event/book-launch%3a-pennybottoms-academy-for-wayward-dogs/111718/",
+    "location": "Rochester, NY",
+    "description": "Book launch for Scott Talbot Evans's fantasy novel about four neurodivergent rescue dogs."
+  },
+  {
+    "title": "Rolling Hills Asylum Guided Flashlight Tour + Ghost Hunt",
+    "date": "2026-12-12",
+    "category": "paranormal-events",
+    "link": "https://www.rollinghillsasylum.com/calendar/2026/12/12/december-12-2026-guided-flashlight-tour-ghost-hunt-49p",
+    "location": "East Bethany, NY",
+    "description": "Guided after-dark flashlight tour and ghost hunt through the historic Rolling Hills Asylum."
+  },
+  {
+    "title": "Spring Screening Series: Bottle Rocket",
+    "date": "2027-02-11",
+    "category": "wes-anderson",
+    "link": "https://www.pgparks.com/event_list/spring-screening-series-bottle-rocket",
+    "location": "Brentwood, MD",
+    "description": "Free screening of Wes Anderson's debut film Bottle Rocket at the Brentwood Arts Exchange (a Wes Anderson film you haven't seen yet)."
+  },
+  {
+    "title": "Fall Harvest Festival at 20 Deep",
+    "date": "2027-10-02",
+    "category": "fall-autumn",
+    "link": "https://www.20deep.com/events/fall-harvest-festival",
+    "location": "Honeoye Falls, NY",
+    "description": "Free one-day harvest festival at 20 Deep Winery with local artisans, hayrides, food trucks, and live music."
+  },
+  {
+    "title": "LaFayette Apple Festival",
+    "date": "2027-10-09",
+    "category": "fall-autumn",
+    "link": "https://www.lafayetteapplefest.org/",
+    "location": "LaFayette, NY",
+    "description": "54th annual apple festival with pancake breakfasts, crafts, food vendors, rides, and live entertainment."
   }
 ]
