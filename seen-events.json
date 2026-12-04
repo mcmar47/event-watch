@@ -10062,5 +10062,45 @@
     "link": "https://www.events1000.com/US/Hobart/109056449245700/Hobart-Book-Village-Festival-of-Women-Writers",
     "location": "Hobart, NY",
     "description": "Annual three-day Catskills festival celebrating women writers with readings, panels, and events across Hobart's book village."
+  },
+  {
+    "title": "RIT Life Sciences Seminar: Navigating the Changing Tides of BioPharma",
+    "date": "2026-12-07",
+    "category": "biotech-longevity",
+    "link": "https://www.rit.edu/events/life-sciences-seminar-navigating-changing-tides-biopharma",
+    "location": "Rochester, NY",
+    "description": "Guest seminar at RIT on biotech industry trends, drug discovery, and career paths, led by Morphocell's Vincent Ling."
+  },
+  {
+    "title": "2027 Upstate NY RNA Symposium",
+    "date": "2027-03-11",
+    "category": "biotech-longevity",
+    "link": "https://www.rna-cerrt.org/2027rnasymposium",
+    "location": "Albany, NY",
+    "description": "Two-day upstate New York RNA research symposium at UAlbany with keynotes, trainee talks, poster sessions, and networking."
+  },
+  {
+    "title": "CRAFT RAVE",
+    "date": "2026-12-10",
+    "category": "literary-booktok",
+    "link": "https://thesirenandthesea.com/events",
+    "location": "Rochester, NY",
+    "description": "Bookstore craft night with live DJ, shared supplies, trinket trading, and community making at The Siren and the Sea."
+  },
+  {
+    "title": "Drop-In Tarot Salon at Morbid Anatomy",
+    "date": "2027-01-24",
+    "category": "occult-esoteric",
+    "link": "https://www.morbidanatomy.org/events/2026/2/1/drop-in-tarot-salon-visit-the-morbid-anatomy-library-in-brooklyn-new-york-4kzpb-sbtss-9cyr7-wlt3y-ffmkc-b8k7a-w23ep-76xb3-5z4c8-6c39b-96j6k-89bdm-remaw-2dg7p-5bph2-ka26z-zn7zs",
+    "location": "Brooklyn, NY",
+    "description": "Free drop-in tarot salon at Brooklyn's Morbid Anatomy Library, with readings, discussion, and its occult collection."
+  },
+  {
+    "title": "New Year's Eve Ghost Hunt & Bicentennial Celebration",
+    "date": "2026-12-31",
+    "category": "paranormal-events",
+    "link": "https://www.rollinghillsasylum.com/calendar/2026/12/31",
+    "location": "East Bethany, NY",
+    "description": "New Year's Eve ghost hunt and bicentennial celebration at historic Rolling Hills Asylum, featuring five hours of investigation."
   }
 ]
