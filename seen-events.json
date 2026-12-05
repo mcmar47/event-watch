@@ -10102,5 +10102,45 @@
     "link": "https://www.rollinghillsasylum.com/calendar/2026/12/31",
     "location": "East Bethany, NY",
     "description": "New Year's Eve ghost hunt and bicentennial celebration at historic Rolling Hills Asylum, featuring five hours of investigation."
+  },
+  {
+    "title": "A Court of Forgotten Melody Midnight Release Party",
+    "date": "2027-01-11",
+    "category": "literary-booktok",
+    "link": "https://stores.barnesandnoble.com/event/9780062228351-0",
+    "location": "Rochester, NY",
+    "description": "Midnight release party at Barnes & Noble Pittsford for Sarah J. Maas's new ACOTAR novel, with cosplay, games, and activities; reservation required."
+  },
+  {
+    "title": "Jeff Kinney Virtual Author Talk",
+    "date": "2027-01-07",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual author talk with Jeff Kinney, #1 New York Times bestselling author and illustrator of the Diary of a Wimpy Kid series."
+  },
+  {
+    "title": "Caro Claire Burke Virtual Author Talk",
+    "date": "2027-01-14",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual author talk with #1 New York Times bestselling author, podcaster, and cultural commentator Caro Claire Burke."
+  },
+  {
+    "title": "Experience Psychic Fair: Batavia Downs",
+    "date": "2027-01-16",
+    "category": "occult-esoteric",
+    "link": "https://www.experiencepsychicfair.com/copy-of-upcoming-fairs-3",
+    "location": "Batavia, NY",
+    "description": "Three-day psychic fair with mediums, tarot and astrology readers, healers, and metaphysical vendors at Batavia Downs."
+  },
+  {
+    "title": "George Award Winners: The Mortal Storm (Dryden Theatre)",
+    "date": "2027-01-06",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/george-award-winners",
+    "location": "Rochester, NY",
+    "description": "Opening night of the Dryden's George Eastman Award retrospective series, screening Frank Borzage's 1940 film The Mortal Storm in 35mm."
   }
 ]
