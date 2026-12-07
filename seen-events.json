@@ -10198,5 +10198,45 @@
     "link": "https://www.eastman.org/event/film-screenings/when-harry-met-sally-dcp",
     "location": "Rochester, NY",
     "description": "New Year's Eve screening of Nora Ephron's When Harry Met Sally at the Dryden Theatre."
+  },
+  {
+    "title": "Elif Shafak: In One Brief Moment All Eternity",
+    "date": "2027-01-13",
+    "category": "literary-booktok",
+    "link": "https://centerforfiction.org/event/the-center-for-fiction-presents-elif-shafak-on-in-one-brief-moment-all-eternity/",
+    "location": "Brooklyn, NY",
+    "description": "Book launch for Elif Shafak's novel In One Brief Moment All Eternity, with a signing at The Center for Fiction."
+  },
+  {
+    "title": "Book Launch: Jessica Winter with David Roth",
+    "date": "2027-01-19",
+    "category": "literary-booktok",
+    "link": "https://greenlightbookstore.com/event/2027-01-19/book-launch-jessica-winter-david-roth",
+    "location": "Brooklyn, NY",
+    "description": "Book launch for Jessica Winter's novel One More Than One, in conversation with David Roth at Greenlight Bookstore."
+  },
+  {
+    "title": "Book Launch: Pajtim Statovci with Kyle Dillon Hertz",
+    "date": "2027-01-27",
+    "category": "literary-booktok",
+    "link": "https://greenlightbookstore.com/event/2027-01-27/book-launch-patjim-statovci-kyle-dillon-hertz",
+    "location": "Brooklyn, NY",
+    "description": "U.S. launch of Pajtim Statovci's novel A Cow Gives Birth at Night, in conversation with Kyle Dillon Hertz."
+  },
+  {
+    "title": "Alchemy and Tarot with Robert Place",
+    "date": "2027-01-30",
+    "category": "occult-esoteric",
+    "link": "https://stayhappening.com/e/alchemy-and-tarot-E2IT02S7HCM",
+    "location": "Saugerties, NY",
+    "description": "Workshop with tarot author Robert M. Place on using the Alchemical Tarot as a guide to inner wisdom."
+  },
+  {
+    "title": "Dinner and a Movie: The Grand Budapest Hotel",
+    "date": "2027-03-20",
+    "category": "wes-anderson",
+    "link": "https://buffaloakg.org/index.php/events/dinner-and-movie-grand-budapest-hotel",
+    "location": "Buffalo, NY",
+    "description": "Multi-course dinner at Buffalo AKG Art Museum with dishes timed to a screening of The Grand Budapest Hotel."
   }
 ]
