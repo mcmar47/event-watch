@@ -10238,5 +10238,53 @@
     "link": "https://buffaloakg.org/index.php/events/dinner-and-movie-grand-budapest-hotel",
     "location": "Buffalo, NY",
     "description": "Multi-course dinner at Buffalo AKG Art Museum with dishes timed to a screening of The Grand Budapest Hotel."
+  },
+  {
+    "title": "Dryden Roundtable: Greater Western New York Film Critics Association Awards Reveal",
+    "date": "2027-01-08",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/dryden-theatre",
+    "location": "Rochester, NY",
+    "description": "Afternoon roundtable at the Dryden Theatre where the Greater Western New York Film Critics Association reveals its annual awards, with a 35mm Singin' in the Rain screening that evening."
+  },
+  {
+    "title": "Literary Partners: Jerry M. Elman, Echoes of History",
+    "date": "2027-01-13",
+    "category": "literary-booktok",
+    "link": "https://writersandbooks.org/upcoming-events/",
+    "location": "Rochester, NY",
+    "description": "Literary Partners reading at Writers & Books with Jerry M. Elman presenting his book Echoes of History."
+  },
+  {
+    "title": "Visiting Authors: Elizabeth Crane, That May Not Mean What You Think",
+    "date": "2027-01-14",
+    "category": "literary-booktok",
+    "link": "https://writersandbooks.org/readings/",
+    "location": "Virtual",
+    "description": "Virtual Writers & Books Visiting Authors reading with Elizabeth Crane discussing her new book That May Not Mean What You Think."
+  },
+  {
+    "title": "Literary Partners: Scott Talbot Evans, Pennybottom's Academy for Wayward Dogs",
+    "date": "2027-01-28",
+    "category": "literary-booktok",
+    "link": "https://writersandbooks.org/upcoming-events/",
+    "location": "Rochester, NY",
+    "description": "Book launch at Writers & Books for Scott Talbot Evans's comic fantasy novel Pennybottom's Academy for Wayward Dogs."
+  },
+  {
+    "title": "Haunted Shanley Hotel Ghost Hunt & Sleepover",
+    "date": "2027-02-06",
+    "category": "paranormal-events",
+    "link": "https://www.hauntedrooms.com/ghost-hunts",
+    "location": "Napanoch, NY",
+    "description": "Ghost hunt at the Haunted Shanley Hotel with investigation sessions from 6pm to midnight and an optional overnight stay."
+  },
+  {
+    "title": "Haunted Phelps Mansion Ghost Hunt",
+    "date": "2027-02-20",
+    "category": "paranormal-events",
+    "link": "https://www.hauntedrooms.com/ghost-hunts",
+    "location": "Binghamton, NY",
+    "description": "Ghost hunt at Binghamton's historic Phelps Mansion, a new Haunted Rooms venue, with investigation sessions from 6pm to midnight."
   }
 ]
