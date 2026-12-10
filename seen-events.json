@@ -10318,5 +10318,21 @@
     "link": "https://www.eventbrite.com/e/brooklyn-heights-at-twilight-the-weird-wonderful-and-in-between-tickets-2005795542462",
     "location": "Brooklyn, NY",
     "description": "Guided twilight walking tour of Brooklyn Heights' uncanny architecture, hidden alleys, and eerie local history."
+  },
+  {
+    "title": "Literary Partners: Gail Hosking, No Glory",
+    "date": "2027-01-30",
+    "category": "literary-booktok",
+    "link": "https://writersandbooks.org/readings/",
+    "location": "Rochester, NY",
+    "description": "In-person reading and signing with author Gail Hosking for her memoir No Glory: A Military Family's Reckoning at Writers & Books."
+  },
+  {
+    "title": "Steeped in Stories: A Romantasy Tea Party",
+    "date": "2027-02-13",
+    "category": "literary-booktok",
+    "link": "https://www.fly92.com/concerts/event/steeped-in-stories-a-romantasy-tea-party1/",
+    "location": "Cohoes, NY",
+    "description": "Romantasy tea party at the Cohoes Public Library with local authors, story excerpts, and fantasy-inspired vendors."
   }
 ]
