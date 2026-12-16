@@ -10454,5 +10454,45 @@
     "link": "https://www.eastman.org/dryden-theatre",
     "location": "Rochester, NY",
     "description": "Afternoon roundtable at the Dryden Theatre where the Greater Western New York Film Critics Association reveals its annual awards."
+  },
+  {
+    "title": "Filmspotting SuperMadness: Citizen Kane with Michael Phillips",
+    "date": "2027-01-08",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "Chicago film critic Michael Phillips presents a 35mm screening of Citizen Kane with a post-screening discussion at the Dryden Theatre."
+  },
+  {
+    "title": "Author Robin Flanigan Presents: Secret Rochester (Webster Public Library)",
+    "date": "2027-02-11",
+    "category": "literary-booktok",
+    "link": "https://websterlibrary.libcal.com/event/17076212",
+    "location": "Webster, NY",
+    "description": "Author talk with Robin L. Flanigan on Secret Rochester, her guide to the city's weird, wonderful, and obscure history."
+  },
+  {
+    "title": "Meet the Author - Book Signing with Julie Ann Whitten",
+    "date": "2027-01-03",
+    "category": "literary-booktok",
+    "link": "https://www.juliewhittenconsulting.com/events",
+    "location": "Webster, NY",
+    "description": "Book signing with transformation advisor Julie Ann Whitten for her books The People Stack and The Panty Stack."
+  },
+  {
+    "title": "Blood Magic and Bound Fates: Eclipse & the Wolf with Akwaeke Emezi",
+    "date": "2027-02-18",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual author talk with bestselling novelist Akwaeke Emezi on blood magic and bound fates in Eclipse & the Wolf."
+  },
+  {
+    "title": "Osteoporosis Awareness: Understanding Your Bones, Protecting your Future",
+    "date": "2027-01-28",
+    "category": "biotech-longevity",
+    "link": "https://www.raom.org/activities-and-programs/osteoporosis-awareness-understanding-your-bones-protecting-your-future",
+    "location": "Rochester, NY",
+    "description": "Community talk at the Rochester Academy of Medicine on understanding osteoporosis and protecting bone health as you age."
   }
 ]
