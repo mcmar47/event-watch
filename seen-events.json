@@ -10494,5 +10494,45 @@
     "link": "https://www.raom.org/activities-and-programs/osteoporosis-awareness-understanding-your-bones-protecting-your-future",
     "location": "Rochester, NY",
     "description": "Community talk at the Rochester Academy of Medicine on understanding osteoporosis and protecting bone health as you age."
+  },
+  {
+    "title": "Retro Holiday Shopping Night!",
+    "date": "2026-12-19",
+    "category": "literary-booktok",
+    "link": "https://thesirenandthesea.com/events",
+    "location": "Rochester, NY",
+    "description": "Bookstore holiday shopping night at The Siren and the Sea with retro and holiday tunes from DJ Toki, free gift wrapping, and discounts for ugly sweaters."
+  },
+  {
+    "title": "Leslie Jamison on The Daughters",
+    "date": "2027-02-08",
+    "category": "literary-booktok",
+    "link": "https://centerforfiction.org/event/the-center-for-fiction-presents-leslie-jamison-on-the-daughters-with-julia-phillips/",
+    "location": "New York, NY",
+    "description": "Leslie Jamison discusses her new novel The Daughters with author Julia Phillips at The Center for Fiction, in person and livestreamed."
+  },
+  {
+    "title": "The Bridge at the Haunted Shanley Hotel",
+    "date": "2027-01-16",
+    "category": "paranormal-events",
+    "link": "https://www.eventbrite.com/e/the-bridge-at-the-haunted-shanley-hotel-a-spiritual-paranormal-weekend-tickets-2005509375529",
+    "location": "Napanoch, NY",
+    "description": "Live mediumship gallery, dinner, séance, and guided paranormal investigation with psychic medium Sahvanna Arienta at the haunted Shanley Hotel."
+  },
+  {
+    "title": "The Arcade @ The Library",
+    "date": "2027-01-17",
+    "category": "retro-gaming",
+    "link": "https://woodlibrary.librarycalendar.com/event/arcade-library-33658",
+    "location": "Canandaigua, NY",
+    "description": "Free-play classic arcade event at Wood Library featuring pinball, Pac-Man, Space Invaders, Street Fighter, and Galaga."
+  },
+  {
+    "title": "Gray Matters: Navigating the Growing Industry of Gray Market Peptides",
+    "date": "2027-01-26",
+    "category": "biotech-longevity",
+    "link": "https://www.nyschp.org/index.php?Itemid=115&day=26&evid=1419&month=01&option=com_jevents&task=icalrepeat.detail&title=rochester-area-society-of-health-system-pharmacists-gray-matters-navigating-the-growing-industry-of-gray-market-peptides&uid=011316c40cc864a377c8c28d9774f79e&year=2027",
+    "location": "Rochester, NY",
+    "description": "Dinner and continuing-education presentation in Rochester on gray-market peptides by pharmacist Corey Plakosh."
   }
 ]
