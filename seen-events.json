@@ -10534,5 +10534,69 @@
     "link": "https://www.nyschp.org/index.php?Itemid=115&day=26&evid=1419&month=01&option=com_jevents&task=icalrepeat.detail&title=rochester-area-society-of-health-system-pharmacists-gray-matters-navigating-the-growing-industry-of-gray-market-peptides&uid=011316c40cc864a377c8c28d9774f79e&year=2027",
     "location": "Rochester, NY",
     "description": "Dinner and continuing-education presentation in Rochester on gray-market peptides by pharmacist Corey Plakosh."
+  },
+  {
+    "title": "Apocalypse Now Redux (35mm) — Dryden Theatre",
+    "date": "2027-01-02",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Francis Ford Coppola's Apocalypse Now Redux opening the Filmspotting SuperMadness series."
+  },
+  {
+    "title": "Citizen Kane (35mm) with Michael Phillips — Dryden Theatre",
+    "date": "2027-01-08",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Citizen Kane with critic Michael Phillips presenting and leading a post-screening discussion."
+  },
+  {
+    "title": "Singin' in the Rain (35mm) with Michael Phillips — Dryden Theatre",
+    "date": "2027-01-09",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Singin' in the Rain with critic Michael Phillips presenting and discussing the film."
+  },
+  {
+    "title": "The Blues Brothers (35mm) with Scott McGee — Dryden Theatre",
+    "date": "2027-01-15",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/event/film-screenings/blues-brothers-35mm",
+    "location": "Rochester, NY",
+    "description": "35mm screening of The Blues Brothers with author Scott McGee introducing and discussing the film."
+  },
+  {
+    "title": "Literary Partners: Kevin W. Brown, Lions Game",
+    "date": "2027-01-16",
+    "category": "literary-booktok",
+    "link": "https://writersandbooks.org/events/",
+    "location": "Rochester, NY",
+    "description": "Reading and book signing with manga author Kevin W. Brown for his book Lions Game."
+  },
+  {
+    "title": "Historic Four Corners Ghost Hunt",
+    "date": "2027-02-21",
+    "category": "paranormal-events",
+    "link": "https://www.hauntedrooms.com/new-york/ghost-hunts/historic-four-corners",
+    "location": "Herkimer, NY",
+    "description": "Overnight paranormal investigation of the 1834 Herkimer County Jail and adjacent Suiter House Museum."
+  },
+  {
+    "title": "Empire State Pen Show 2027",
+    "date": "2027-10-22",
+    "category": "pen-stationery",
+    "link": "https://espenshow.com/",
+    "location": "New York, NY",
+    "description": "Third annual fountain pen and stationery show featuring 180 exhibitor tables at the New York Hilton Midtown."
+  },
+  {
+    "title": "Fantastic Mr. Fox — Wes Anderson Series",
+    "date": "2027-01-29",
+    "category": "wes-anderson",
+    "link": "https://buskirkchumley.org/slide/",
+    "location": "Bloomington, IN",
+    "description": "Screening of Wes Anderson's stop-motion film Fantastic Mr. Fox as part of a theater retrospective series."
   }
 ]
