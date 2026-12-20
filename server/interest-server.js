@@ -26,6 +26,7 @@ import { fileURLToPath } from "node:url"
 
 import { createMarkServer } from "radar-kit/markServer"
 import { KEY_FIELDS } from "../markKey.mjs"
+import { createGlanceRoute } from "./glance.js"
 
 const REPO_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..")
 
@@ -37,4 +38,5 @@ createMarkServer({
   // they ever diverged, every mark written here would become invisible to it.
   keyFields: KEY_FIELDS,
   runUnit: "event-watch.service",
+  extraRoutes: [createGlanceRoute(REPO_DIR)], // the Front Desk card (glance.js), read-only
 }).listen()
