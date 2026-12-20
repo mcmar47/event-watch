@@ -10638,5 +10638,45 @@
     "link": "https://www.eventbrite.com/e/journaling-club-techo-kaigi-2027-tickets-2006468094082",
     "location": "Clyde, NY",
     "description": "New Year journaling meetup with inspiration and a creative supply swap at Dead Anthems Books & Music."
+  },
+  {
+    "title": "AI in Drug Discovery: Patent Implications",
+    "date": "2027-02-17",
+    "category": "biotech-longevity",
+    "link": "https://www.monroeupstatenyapex.org/events/ai-in-drug-discovery-patent-implications",
+    "location": "Rochester, NY",
+    "description": "Talk on AI's role in drug discovery and biotechnology, covering patentability, USPTO guidance, and inventorship issues."
+  },
+  {
+    "title": "Angie Thomas Author Talk & Signing",
+    "date": "2027-01-13",
+    "category": "literary-booktok",
+    "link": "https://rochester.beyondthenest.com/content/meet-author-angie-thomas",
+    "location": "Rochester, NY",
+    "description": "Author talk, Q&A, and signing with Angie Thomas, bestselling author of The Hate U Give, at Brighton Memorial Library."
+  },
+  {
+    "title": "Experience Psychic Fair – Batavia",
+    "date": "2027-01-15",
+    "category": "occult-esoteric",
+    "link": "https://www.experiencepsychicfair.com/copy-of-new-york-fairs",
+    "location": "Batavia, NY",
+    "description": "Three-day psychic fair with mediums, tarot and intuitive readers, energy healers, crystals, metaphysical vendors, and free lectures."
+  },
+  {
+    "title": "Bottle Rocket Screening (Brentwood Arts Exchange)",
+    "date": "2027-02-11",
+    "category": "wes-anderson",
+    "link": "https://www.pgparks.com/event_list/spring-screening-series-bottle-rocket",
+    "location": "Brentwood, MD",
+    "description": "Free screening of Wes Anderson's debut feature Bottle Rocket at the Brentwood Arts Exchange. (a Wes Anderson film you haven't seen yet)"
+  },
+  {
+    "title": "Shanley Hotel Ghost Hunt & Overnight VIP",
+    "date": "2027-02-06",
+    "category": "paranormal-events",
+    "link": "https://www.wamc.org/community-calendar/event/shanley-hotel-ghost-hunt-amp-overnight-vip-16-11-2026-04-04-10",
+    "location": "Napanoch, NY",
+    "description": "Six-hour investigation of the haunted 1845 Shanley Hotel with history tour, vigils, and ghost-hunting equipment; overnight VIP add-on."
   }
 ]
