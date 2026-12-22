@@ -10742,5 +10742,53 @@
     "link": "https://mcnallyjackson.com/events/tags/online",
     "location": "New York, NY",
     "description": "Playwright Jon Robin Baitz discusses his dystopian debut novel with critic Frank Rich at McNally Jackson Seaport."
+  },
+  {
+    "title": "Meet Author Angie Thomas (Brighton Memorial Library)",
+    "date": "2027-01-13",
+    "category": "literary-booktok",
+    "link": "https://rochester.beyondthenest.com/content/meet-author-angie-thomas",
+    "location": "Rochester, NY",
+    "description": "Free author talk, Q&A, and book signing with YA novelist Angie Thomas at Brighton Memorial Library."
+  },
+  {
+    "title": "2027 Upstate New York RNA Symposium",
+    "date": "2027-03-10",
+    "category": "biotech-longevity",
+    "link": "https://www.rna-cerrt.org/2027rnasymposium",
+    "location": "Albany, NY",
+    "description": "Three-day upstate RNA research symposium at University at Albany with keynotes, trainee talks, and poster sessions."
+  },
+  {
+    "title": "Agricultural Fair at Genesee Country Village & Museum",
+    "date": "2027-10-02",
+    "category": "fall-autumn",
+    "link": "https://www.gcv.org/ag-fair/",
+    "location": "Mumford, NY",
+    "description": "Two-day harvest fair at Genesee Country Village & Museum with livestock demos, entertainment, and a farmers market."
+  },
+  {
+    "title": "Citizen Kane (35mm) with critic Michael Phillips",
+    "date": "2027-01-08",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Citizen Kane at Dryden Theatre with critic Michael Phillips presenting and leading a post-film discussion."
+  },
+  {
+    "title": "Singin' in the Rain (35mm) with critic Michael Phillips",
+    "date": "2027-01-09",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Singin' in the Rain at Dryden Theatre with critic Michael Phillips presenting and leading a discussion."
+  },
+  {
+    "title": "Greater Western New York Film Critics Association Awards Announcement with Michael Phillips",
+    "date": "2027-01-09",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/events/film-screenings",
+    "location": "Rochester, NY",
+    "description": "Dryden Roundtable awards-season event with critic Michael Phillips revealing the Greater Western New York Film Critics Association Awards."
   }
 ]
