@@ -10790,5 +10790,53 @@
     "link": "https://www.eastman.org/events/film-screenings",
     "location": "Rochester, NY",
     "description": "Dryden Roundtable awards-season event with critic Michael Phillips revealing the Greater Western New York Film Critics Association Awards."
+  },
+  {
+    "title": "Harnessing Joy Through Life's Great Labors: A Conversation with Brandi Sellerz-Jackson",
+    "date": "2027-01-19",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual author talk with doula and storyteller Brandi Sellerz-Jackson on finding joy through life's great labors."
+  },
+  {
+    "title": "Into the Long Night: Grief, Wonder, and Life in Antarctica with Stephanie Krzywonos",
+    "date": "2027-01-21",
+    "category": "literary-booktok",
+    "link": "https://libraryc.org/roccitylibrary/upcoming",
+    "location": "Virtual",
+    "description": "Virtual author talk with former South Pole station coordinator Stephanie Krzywonos on grief, wonder, and life in Antarctica."
+  },
+  {
+    "title": "Experience Psychic Fair (Finger Lakes Gaming & Racetrack)",
+    "date": "2027-02-06",
+    "category": "occult-esoteric",
+    "link": "https://www.experiencepsychicfair.com/copy-of-new-york-fairs",
+    "location": "Farmington, NY",
+    "description": "Weekend psychic fair with mediums, tarot and intuitive readers, energy healers, crystals, and free lectures at Finger Lakes Gaming & Racetrack."
+  },
+  {
+    "title": "DestinyReader Psychic Fair",
+    "date": "2027-01-09",
+    "category": "occult-esoteric",
+    "link": "https://stayhappening.com/e/destinyreader-psychic-fair-at-quality-inn-suburban-studios-6555-old-collamer-rd-s-east-syracuse-ny-E2IT074F1XB",
+    "location": "East Syracuse, NY",
+    "description": "Two-day psychic fair with mediums, palmists, tarot readers, reiki healings, crystals, and metaphysical shopping at a Quality Inn."
+  },
+  {
+    "title": "Rushmore (Wes Anderson Series)",
+    "date": "2027-01-15",
+    "category": "wes-anderson",
+    "link": "https://buskirkchumley.org/slide/rushmore-1998-wes-anderson-series/",
+    "location": "Bloomington, IN",
+    "description": "Screening of Wes Anderson's 1998 comedy Rushmore as part of the theater's Wes Anderson series."
+  },
+  {
+    "title": "The Grand Budapest Hotel (Wes Anderson Series)",
+    "date": "2027-02-05",
+    "category": "wes-anderson",
+    "link": "https://buskirkchumley.org/events/the-grand-budapest-hotel-2014-wes-anderson-series-february-5-2027/",
+    "location": "Bloomington, IN",
+    "description": "Screening of Wes Anderson's The Grand Budapest Hotel as part of the theater's Wes Anderson series."
   }
 ]
