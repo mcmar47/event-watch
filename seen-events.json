@@ -10838,5 +10838,69 @@
     "link": "https://buskirkchumley.org/events/the-grand-budapest-hotel-2014-wes-anderson-series-february-5-2027/",
     "location": "Bloomington, IN",
     "description": "Screening of Wes Anderson's The Grand Budapest Hotel as part of the theater's Wes Anderson series."
+  },
+  {
+    "title": "Silent Reading Night",
+    "date": "2027-01-21",
+    "category": "literary-booktok",
+    "link": "https://thesirenandthesea.com/events",
+    "location": "Rochester, NY",
+    "description": "Free silent reading night at The Siren and the Sea with structured reading blocks and discussion breaks."
+  },
+  {
+    "title": "R-Spec Monthly Meeting (Speculative Fiction)",
+    "date": "2027-02-02",
+    "category": "literary-booktok",
+    "link": "https://stores.barnesandnoble.com/event/9780062150078-56",
+    "location": "Rochester, NY",
+    "description": "Monthly speculative-fiction group at Barnes & Noble Pittsford for writers and readers to discuss sci-fi, fantasy, and horror."
+  },
+  {
+    "title": "Navigating Research and Innovation: FDA Processes, Intellectual Property, and Legal Protections",
+    "date": "2027-01-14",
+    "category": "biotech-longevity",
+    "link": "https://events.rochester.edu/event/navigating-research-and-innovation",
+    "location": "Rochester, NY",
+    "description": "University of Rochester CTSI panel on FDA processes, intellectual property, and legal protections for research innovations."
+  },
+  {
+    "title": "New Years at Wildwood",
+    "date": "2026-12-31",
+    "category": "paranormal-events",
+    "link": "https://www.eventbrite.com/e/new-years-at-wildwood-tickets-2003456577555",
+    "location": "Salamanca, NY",
+    "description": "Three-night New Year's paranormal investigation at the historic Wildwood Sanitarium with spirit sessions and group ghost hunts."
+  },
+  {
+    "title": "Canterra Winter Market – Gallery 451",
+    "date": "2027-01-23",
+    "category": "occult-esoteric",
+    "link": "https://www.wnyvendorwatch.com/market/264",
+    "location": "Buffalo, NY",
+    "description": "Buffalo winter market with local makers, crystals, tarot readings, and an optional $20 incense-making workshop."
+  },
+  {
+    "title": "Writers Series: Alison Stine",
+    "date": "2027-03-04",
+    "category": "literary-booktok",
+    "link": "https://www.stlawu.edu/offices/writers-series",
+    "location": "Canton, NY",
+    "description": "Author Alison Stine reads from her work, answers questions, and signs books at St. Lawrence University."
+  },
+  {
+    "title": "Cybersecurity through the Lens of Fiction with Holly Payne-Strange",
+    "date": "2027-02-24",
+    "category": "literary-booktok",
+    "link": "https://onlib-manilus.libcal.com/event/17605394",
+    "location": "Manlius, NY",
+    "description": "Author Holly Payne-Strange discusses cybersecurity and the psychology behind her debut thriller Every Last Bone at Manlius Library."
+  },
+  {
+    "title": "Kim Stanley Robinson: The Best Journey in the World",
+    "date": "2027-01-19",
+    "category": "literary-booktok",
+    "link": "https://bookevents.nyc/events/kim-stanley-robinson-92nd-street-y-jan-19-2027",
+    "location": "New York, NY",
+    "description": "Sci-fi author Kim Stanley Robinson discusses his new Antarctica book The Best Journey in the World at 92nd Street Y."
   }
 ]
