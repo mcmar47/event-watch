@@ -10902,5 +10902,61 @@
     "link": "https://bookevents.nyc/events/kim-stanley-robinson-92nd-street-y-jan-19-2027",
     "location": "New York, NY",
     "description": "Sci-fi author Kim Stanley Robinson discusses his new Antarctica book The Best Journey in the World at 92nd Street Y."
+  },
+  {
+    "title": "Bukhman International Booker Prize 2027 Longlist Announcement",
+    "date": "2027-03-16",
+    "category": "literary-booktok",
+    "link": "https://thebookerprizes.com/the-booker-library/prize-years/international/2027",
+    "location": "Virtual",
+    "description": "Announcement of the longlist for the 2027 Bukhman International Booker Prize for translated fiction."
+  },
+  {
+    "title": "Bukhman International Booker Prize 2027 Shortlist Announcement",
+    "date": "2027-04-15",
+    "category": "literary-booktok",
+    "link": "https://thebookerprizes.com/the-booker-library/prize-years/international/2027",
+    "location": "Virtual",
+    "description": "Announcement of the six-book shortlist for the 2027 Bukhman International Booker Prize for translated fiction."
+  },
+  {
+    "title": "Experience Psychic Fair (Farmington)",
+    "date": "2027-02-06",
+    "category": "occult-esoteric",
+    "link": "https://www.experiencepsychicfair.com/copy-of-new-york-fairs",
+    "location": "Farmington, NY",
+    "description": "Two-day psychic fair with mediums, tarot readers, energy healers, crystals, and metaphysical vendors at Finger Lakes Gaming & Racetrack."
+  },
+  {
+    "title": "Buffalo Horror Garage Sale",
+    "date": "2027-04-09",
+    "category": "occult-esoteric",
+    "link": "https://www.eventbrite.com/e/silk-screams-presents-the-buffalo-horror-garage-sale-tickets-2004070271129",
+    "location": "Amherst, NY",
+    "description": "Three-day horror convention with 100 vendors, celebrity guests, panels, and movie screenings at the Buffalo Marriott Niagara."
+  },
+  {
+    "title": "The Royal Tenenbaums + Intro (Roxy Cinema)",
+    "date": "2026-12-27",
+    "category": "wes-anderson",
+    "link": "https://www.roxycinemanewyork.com/screenings/the-royal-tenenbaums-intro/",
+    "location": "New York, NY",
+    "description": "Screening of Wes Anderson's The Royal Tenenbaums introduced by writer Hannah Strong for her book Colors of Wes Anderson."
+  },
+  {
+    "title": "Filmspotting SuperMadness: Singin' in the Rain with Michael Phillips",
+    "date": "2027-01-09",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Singin' in the Rain with critic Michael Phillips introducing and leading a post-film discussion."
+  },
+  {
+    "title": "Parasite (DCP) - Free for Members",
+    "date": "2027-01-23",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/event/film-screenings-member-events/parasite-dcp-free-members",
+    "location": "Rochester, NY",
+    "description": "DCP screening of Bong Joon-ho's Parasite in the Filmspotting SuperMadness series, free for members."
   }
 ]
