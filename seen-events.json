@@ -10958,5 +10958,37 @@
     "link": "https://www.eastman.org/event/film-screenings-member-events/parasite-dcp-free-members",
     "location": "Rochester, NY",
     "description": "DCP screening of Bong Joon-ho's Parasite in the Filmspotting SuperMadness series, free for members."
+  },
+  {
+    "title": "For the Love of Books: A Scholastic Style Book Fair for Adults",
+    "date": "2027-02-13",
+    "category": "literary-booktok",
+    "link": "https://canandaigua.com/events/for-the-love-of-books-a-scholastic-style-book-fair-for-adult/",
+    "location": "Farmington, NY",
+    "description": "Adult book fair with a pop-up bookstore from Ampersand Books, local authors, author talks, and handmade book-themed goods."
+  },
+  {
+    "title": "Envision at ARTISANworks",
+    "date": "2027-01-10",
+    "category": "occult-esoteric",
+    "link": "https://artisanworks.net/event-list/",
+    "location": "Rochester, NY",
+    "description": "Vision-board and wellness event at ARTISANworks with tarot, aura photography, reiki, chair massage, and local artisan shopping."
+  },
+  {
+    "title": "Hop Harvest - Genesee Country Village & Museum",
+    "date": "2027-09-04",
+    "category": "fall-autumn",
+    "link": "https://www.gcv.org/hop-harvest/",
+    "location": "Mumford, NY",
+    "description": "Hops and grape harvest celebration at Genesee Country Village with live music, German dancing, food, and brewery tours."
+  },
+  {
+    "title": "The Purple Painted Lady Festival",
+    "date": "2027-09-18",
+    "category": "fall-autumn",
+    "link": "https://www.thepurplepaintedladyfestival.com/",
+    "location": "Palmyra, NY",
+    "description": "Annual two-day art festival in Palmyra with 350 artists, 25 food trucks, live bands, and vendor shopping."
   }
 ]
