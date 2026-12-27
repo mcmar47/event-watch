@@ -10990,5 +10990,61 @@
     "link": "https://www.thepurplepaintedladyfestival.com/",
     "location": "Palmyra, NY",
     "description": "Annual two-day art festival in Palmyra with 350 artists, 25 food trucks, live bands, and vendor shopping."
+  },
+  {
+    "title": "House of Forgotten Souls Launch Event",
+    "date": "2027-01-19",
+    "category": "literary-booktok",
+    "link": "https://booksofwonder.com/blogs/upcoming-events",
+    "location": "New York, NY",
+    "description": "Launch event for Kat Cho's YA fantasy House of Forgotten Souls, in conversation with Ryan La Sala."
+  },
+  {
+    "title": "6th Annual Self-Care Soirée",
+    "date": "2027-02-20",
+    "category": "occult-esoteric",
+    "link": "https://artisanworks.net/event-list/",
+    "location": "Rochester, NY",
+    "description": "Two-day self-care market with 50+ vendors, tarot readers, aura photography, chair massage, and spa services."
+  },
+  {
+    "title": "Talismanic Magic: An Occult History with Melissa Madara",
+    "date": "2027-01-14",
+    "category": "occult-esoteric",
+    "link": "https://junglibrary.org/store/p/talismanic-magic-an-occult-history-with-melissa-madara-1",
+    "location": "New York, NY",
+    "description": "Free lecture on the occult history of talismans, from ancient amulets to early modern ritual objects."
+  },
+  {
+    "title": "Squatchin in the Snow",
+    "date": "2027-02-06",
+    "category": "paranormal-events",
+    "link": "https://www.lakegeorge.com/event/squatchin-in-the-snow-281771/",
+    "location": "Lake George, NY",
+    "description": "Daytime Bigfoot conference with researcher talks, regional vendors, and a meetup for Sasquatch enthusiasts."
+  },
+  {
+    "title": "THE BEAST",
+    "date": "2027-07-08",
+    "category": "retro-gaming",
+    "link": "https://www.pinballprofile.com/thebeast/",
+    "location": "Buffalo, NY",
+    "description": "Fifth annual Stern Pro Circuit pinball tournament weekend, with main and classics divisions, limited to 150 players."
+  },
+  {
+    "title": "Medicare and Medicaid Coverage and Reimbursement Considerations for Innovator Start-Up Life Sciences Companies",
+    "date": "2027-01-20",
+    "category": "biotech-longevity",
+    "link": "https://www.monroeupstatenyapex.org/events/medicare-and-medicaid-coverage-and-reimbursement-considerations-for-innovator-start-up-life-sciences-companies",
+    "location": "Rochester, NY",
+    "description": "Seminar on Medicare and Medicaid coverage, reimbursement, and regulatory planning for life-science startup drug and device makers."
+  },
+  {
+    "title": "Spirits of the Past: A Walk in the Dark",
+    "date": "2027-10-15",
+    "category": "fall-autumn",
+    "link": "https://www.gcv.org/spirits/",
+    "location": "Mumford, NY",
+    "description": "Candlelight tours through the 19th-century historic village recounting dark tales of Edgar Allan Poe."
   }
 ]
