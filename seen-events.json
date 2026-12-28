@@ -11046,5 +11046,53 @@
     "link": "https://www.gcv.org/spirits/",
     "location": "Mumford, NY",
     "description": "Candlelight tours through the 19th-century historic village recounting dark tales of Edgar Allan Poe."
+  },
+  {
+    "title": "Ross Montgomery Celebrates The Shadows of Kensington Gore",
+    "date": "2027-01-12",
+    "category": "literary-booktok",
+    "link": "https://www.eventbrite.com/e/bn-midday-mystery-virtual-ross-montgomerys-the-shadows-of-kensington-gore-tickets-2005721027586",
+    "location": "Virtual",
+    "description": "Live virtual Barnes & Noble Midday Mystery talk with author Ross Montgomery about his novel The Shadows of Kensington Gore."
+  },
+  {
+    "title": "Neonatal Immunology Symposium: From Ontogeny to Outcome",
+    "date": "2027-03-30",
+    "category": "biotech-longevity",
+    "link": "https://www.urmc.rochester.edu/childrens-hospital/neonatology/neonatal-immunology-symposium",
+    "location": "Rochester, NY",
+    "description": "University of Rochester research symposium on neonatal immune development and its implications for health across the lifespan."
+  },
+  {
+    "title": "The Tree of Life (35mm)",
+    "date": "2027-02-20",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Terrence Malick's The Tree of Life at the Dryden Theatre during the Filmspotting SuperMadness series."
+  },
+  {
+    "title": "Sherlock, Jr. (35mm)",
+    "date": "2027-03-02",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Buster Keaton's silent comedy Sherlock, Jr. at the Dryden Theatre during Filmspotting SuperMadness."
+  },
+  {
+    "title": "Blade Runner (35mm)",
+    "date": "2027-03-06",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/filmspotting-supermadness",
+    "location": "Rochester, NY",
+    "description": "35mm screening of Ridley Scott's Blade Runner at the Dryden Theatre during the Filmspotting SuperMadness series."
+  },
+  {
+    "title": "Isle of Dogs Screening",
+    "date": "2027-01-16",
+    "category": "wes-anderson",
+    "link": "https://studios.wearebraindead.com/upcoming-films-3/",
+    "location": "Los Angeles, CA",
+    "description": "Screening of Wes Anderson's stop-motion film Isle of Dogs at Brain Dead Studios in Los Angeles."
   }
 ]
