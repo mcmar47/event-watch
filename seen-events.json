@@ -11094,5 +11094,61 @@
     "link": "https://studios.wearebraindead.com/upcoming-films-3/",
     "location": "Los Angeles, CA",
     "description": "Screening of Wes Anderson's stop-motion film Isle of Dogs at Brain Dead Studios in Los Angeles."
+  },
+  {
+    "title": "National Book Critics Circle 2027 Awards Shortlist Announcement",
+    "date": "2027-01-12",
+    "category": "literary-booktok",
+    "link": "https://www.bookcritics.org/",
+    "location": "Virtual",
+    "description": "National Book Critics Circle announces the shortlists in six categories for its annual book awards."
+  },
+  {
+    "title": "National Book Critics Circle 2027 Awards Winners Announcement",
+    "date": "2027-03-25",
+    "category": "literary-booktok",
+    "link": "https://www.bookcritics.org/",
+    "location": "New York, NY",
+    "description": "National Book Critics Circle announces the winners of its annual book awards at a New York ceremony."
+  },
+  {
+    "title": "Wayétu Moore + Yaa Gyasi: Habila",
+    "date": "2027-01-12",
+    "category": "literary-booktok",
+    "link": "https://www.strandbooks.com/wayetu-moore-yaa-gyasi-habila.html",
+    "location": "New York, NY",
+    "description": "Release event at the Strand with novelist Wayétu Moore discussing Habila, in conversation with Yaa Gyasi."
+  },
+  {
+    "title": "David Leavitt + Kyle Dillon Hertz: Bright Monday",
+    "date": "2027-01-13",
+    "category": "literary-booktok",
+    "link": "https://www.strandbooks.com/david-leavitt-kyle-dillon-hertz-bright-monday.html",
+    "location": "New York, NY",
+    "description": "Strand release event with David Leavitt discussing his new novel Bright Monday, in conversation with Kyle Dillon Hertz."
+  },
+  {
+    "title": "World Oddities Expo Rochester 2027",
+    "date": "2027-11-13",
+    "category": "occult-esoteric",
+    "link": "https://worldodditiesexpo.com/rochester-ny/",
+    "location": "Rochester, NY",
+    "description": "Traveling oddities and macabre convention with vendors, performers, speakers, and tattoo artists at the Rochester Riverside Convention Center."
+  },
+  {
+    "title": "Spirits of Winter Night at the Phelps Mansion",
+    "date": "2027-03-06",
+    "category": "paranormal-events",
+    "link": "https://hauntedhistorytrail.com/events/spirits-of-winter-night-at-the-phelps-mansion",
+    "location": "Binghamton, NY",
+    "description": "Ghost investigation at the Phelps Mansion Museum with paranormal investigator Brian J. Cano, preceded by his lecture."
+  },
+  {
+    "title": "Goblin:Pygmalion (Shaw Festival 2027)",
+    "date": "2027-06-16",
+    "category": "theatre",
+    "link": "https://www.shawfest.com/2027-season/",
+    "location": "Niagara-on-the-Lake, ON",
+    "description": "Shaw Festival production of Goblin:Pygmalion at the Jackie Maxwell Studio Theatre; across the border in Ontario, passport needed."
   }
 ]
