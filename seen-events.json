@@ -11158,5 +11158,53 @@
     "link": "https://rochestermorning.com/events/evt_E9bWtw2qUAEe",
     "location": "Rochester, NY",
     "description": "Beginner modern calligraphy workshop at Flight Wine Bar with instruction and a take-home starter kit."
+  },
+  {
+    "title": "Mildred Pierce (35mm) — JanNoirary",
+    "date": "2027-01-06",
+    "category": "rochester-venues",
+    "link": "https://www.eastman.org/jannoirary",
+    "location": "Rochester, NY",
+    "description": "Opening night of the Dryden's JanNoirary film-noir series, screening Mildred Pierce in 35mm."
+  },
+  {
+    "title": "Wes Anderson's The Grand Budapest Hotel (Free Film)",
+    "date": "2027-01-08",
+    "category": "wes-anderson",
+    "link": "https://www.clubfreetime.com/new-york-city-nyc/free-film/2027-01-08/event/776602",
+    "location": "New York, NY",
+    "description": "Free afternoon screening of Wes Anderson's The Grand Budapest Hotel in Manhattan."
+  },
+  {
+    "title": "Art and Astrology",
+    "date": "2027-01-13",
+    "category": "occult-esoteric",
+    "link": "https://www.eventbrite.com/e/art-and-astrology-tickets-2006745163805",
+    "location": "New York, NY",
+    "description": "Evening of tarot readings, astrology guidance, and hands-on art activities in Manhattan."
+  },
+  {
+    "title": "Painting Your Astrological Compass",
+    "date": "2027-01-17",
+    "category": "occult-esoteric",
+    "link": "https://calyxstudios.com/products/painting-your-astrological-compass",
+    "location": "Brooklyn, NY",
+    "description": "Workshop painting personal birth charts with natural dyes at Calyx Studios in Brooklyn."
+  },
+  {
+    "title": "2027 IIS Conference on Trained Immunity",
+    "date": "2027-10-05",
+    "category": "biotech-longevity",
+    "link": "https://www.urmc.rochester.edu/institute-for-immunological-sciences/news-events",
+    "location": "Rochester, NY",
+    "description": "University of Rochester conference on trained immunity and innate immune memory."
+  },
+  {
+    "title": "NERLSCD 2027",
+    "date": "2027-10-27",
+    "category": "biotech-longevity",
+    "link": "https://nerlscd.abrf.org/",
+    "location": "Rochester, NY",
+    "description": "Regional biotech conference in Rochester on core facility research and laboratory technologies."
   }
 ]
