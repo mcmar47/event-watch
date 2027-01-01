@@ -11206,5 +11206,61 @@
     "link": "https://nerlscd.abrf.org/",
     "location": "Rochester, NY",
     "description": "Regional biotech conference in Rochester on core facility research and laboratory technologies."
+  },
+  {
+    "title": "Rochester Speakers Series: Lulu Miller",
+    "date": "2027-05-11",
+    "category": "literary-booktok",
+    "link": "https://www.rochesterspeakers.org/",
+    "location": "Rochester, NY",
+    "description": "Rochester Speakers Series conversation with author and Radiolab co-host Lulu Miller about her writing."
+  },
+  {
+    "title": "The Royal Tenenbaums Live Reading",
+    "date": "2027-02-06",
+    "category": "wes-anderson",
+    "link": "https://www.timeout.com/newyork/news/amanda-seyfried-matthew-broderick-andy-cohen-and-more-to-do-1-night-only-live-reading-of-a-wes-anderson-classic-122926",
+    "location": "New York, NY",
+    "description": "One-night-only benefit live reading of Wes Anderson's The Royal Tenenbaums with Amanda Seyfried, Matthew Broderick, and Andy Cohen."
+  },
+  {
+    "title": "Beltanica Prelude: Walpurgisnacht",
+    "date": "2027-04-30",
+    "category": "occult-esoteric",
+    "link": "https://www.beltanica.com/",
+    "location": "Warwick, NY",
+    "description": "Indoor Walpurgisnacht celebration with a psychic fair, vendor village, live ritual, music, and magick bar."
+  },
+  {
+    "title": "5th Annual Beltanica Festival",
+    "date": "2027-05-08",
+    "category": "occult-esoteric",
+    "link": "https://www.beltanica.com/",
+    "location": "Warwick, NY",
+    "description": "Outdoor Beltane festival with vendor village, workshops, live music, performers, and a Maypole ritual and dance."
+  },
+  {
+    "title": "Palmyra Investigation",
+    "date": "2027-07-31",
+    "category": "paranormal-events",
+    "link": "https://www.neverstopsearching.com/palmyra",
+    "location": "Palmyra, NY",
+    "description": "Paranormal investigator Brian J. Cano leads a night of ghost hunting at Historic Palmyra's haunted museums."
+  },
+  {
+    "title": "Museum of the Dead",
+    "date": "2027-10-29",
+    "category": "occult-esoteric",
+    "link": "https://www.meetdaisy.co/calendars/memorial-art-gallery/events/museum-of-the-dead",
+    "location": "Rochester, NY",
+    "description": "Memorial Art Gallery's Halloween party with art, music, costume contest, fortune-telling, and ghost tours."
+  },
+  {
+    "title": "Newfane Apple Harvest Festival",
+    "date": "2027-09-26",
+    "category": "fall-autumn",
+    "link": "https://newfanehistoricalsociety.com/calendar.html",
+    "location": "Newfane, NY",
+    "description": "48th annual harvest festival at Newfane's Country Village with local vendors, food, music, and crafts."
   }
 ]
