@@ -16,9 +16,12 @@ are what someone clicked, as opposed to what this prompt predicts they would lik
 The block is explicit that an unmarked event carries **no** signal — an event that was
 delivered and never starred is not a rejection, especially while marks are still sparse.
 
-Before searching, determine today's actual current date (do not assume or guess —
-check the current date as part of this run, e.g. via the `date` shell command). Use
-that as your reference point for "future" in everything below.
+Today's date is given at the end of this prompt. Use that as your reference point
+for "future" in everything below; never assume or guess another one.
+
+You have no shell and can't write files. Use the read tool for the files named
+below, and the other tools for everything else. The wrapper script saves the run
+to git after you finish.
 
 Search the web for newly announced events in these categories. Each category
 lists its exact `category` field value (the slug used in seen-events.json and
@@ -217,8 +220,6 @@ deterministic code, not something to reimplement:
 - Only after the single send succeeds: call `append_seen_events` with the
   same events list. It appends to seen-events.json (skipping any exact
   duplicates as a final safety net) and deletes new-events.json for you.
-  Then commit seen-events.json with a message like "Add N new events from
-  [date] run" and push to the current branch.
 
   This step is mandatory and comes IMMEDIATELY after `send_digest_email`,
   before `record_outcome` and before any summary. 2026-09-26: the agent
@@ -232,12 +233,12 @@ deterministic code, not something to reimplement:
   name or a sub-topic label — display names render an empty digest body.
 
 If no new events are found in any category, do not send an email — just skip
-straight to the FINAL STEP below without committing.
+straight to the FINAL STEP below.
 
 FINAL STEP — always do this, and do it last, on every run that reaches a
 conclusion. Call `record_outcome` exactly once:
 
-- After a digest was sent (i.e. after `append_seen_events` and the commit/push):
+- After a digest was sent (i.e. after `append_seen_events`):
   `record_outcome` with `sent: true`, `eventCount` = the number of events sent,
   and a one-line `note`.
 - After a run that found nothing new in any category and correctly sent nothing:

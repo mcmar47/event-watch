@@ -91,6 +91,10 @@ Unusually for the fleet, this repo has **three** copies of essentially the same 
   `(title, date)` way. The agent **never** reads it — not a calibration signal, just a client-side
   "stop showing me this" flag kept on the Pi so it survives a phone reinstall.
 
+- **The agent has no shell, can't write files and can't read outside this repo** (`permission` in
+  `opencode.json`, since 2027-01-02; fleet-docs/RADAR-PERMISSIONS-PLAN.md). The wrapper refuses to start
+  otherwise, puts today's date in the prompt, and commits `seen-events.json`. A new need goes in a plugin
+  tool, not back into the shell.
 - **Canon gaps** (2026-10-30). The wrapper also runs shelf's `bin/canon-gaps.js` into
   `canon-gaps.json` (gitignored, removed first, non-fatal). The theatre and Wes Anderson
   categories put productions/screenings of the plays and films you haven't read or seen first
