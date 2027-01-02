@@ -11262,5 +11262,45 @@
     "link": "https://newfanehistoricalsociety.com/calendar.html",
     "location": "Newfane, NY",
     "description": "48th annual harvest festival at Newfane's Country Village with local vendors, food, music, and crafts."
+  },
+  {
+    "title": "Edward Ashton Book Signing",
+    "date": "2027-03-06",
+    "category": "literary-booktok",
+    "link": "https://stores.barnesandnoble.com/event/9780062230194-0",
+    "location": "Rochester, NY",
+    "description": "Local author Edward Ashton signs copies of Mickey Prime, the newest entry in his Mickey7 science-fiction series, at Barnes & Noble Pittsford."
+  },
+  {
+    "title": "Daphne Palasi Andreades on Lucid Dreams with Jessica Hagedorn",
+    "date": "2027-01-20",
+    "category": "literary-booktok",
+    "link": "https://centerforfiction.org/event/the-center-for-fiction-presents-daphne-palasi-andreades-on-lucid-dreams-with-jessica-hagedorn/",
+    "location": "New York, NY",
+    "description": "Launch event for Daphne Palasi Andreades's novel Lucid Dreams, in conversation with author Jessica Hagedorn, with a book signing."
+  },
+  {
+    "title": "Evening With the Angels",
+    "date": "2027-01-29",
+    "category": "paranormal-events",
+    "link": "https://events.yodel.today/pittsfordserochester-ny/event/ONE-Wellness-Center/Evening-With-the-Angels/6b34c156b39f1a9c3dcfc5de",
+    "location": "Rochester, NY",
+    "description": "Medium Sage Walker shares messages from angels, guides, and masters, with every attendee receiving a reading at ONE Wellness Center."
+  },
+  {
+    "title": "Movie Matinee: The Grand Budapest Hotel",
+    "date": "2027-01-08",
+    "category": "wes-anderson",
+    "link": "https://www.nypl.org/events/programs/2027/01/08/movie-matinee-grand-budapest-hotel",
+    "location": "New York, NY",
+    "description": "Free afternoon screening of Wes Anderson's The Grand Budapest Hotel at the New York Public Library's Columbus Library."
+  },
+  {
+    "title": "Gore Mountain Harvest Fest",
+    "date": "2027-10-09",
+    "category": "fall-autumn",
+    "link": "https://www.visitlakegeorge.com/event/gore-mountain-harvest-fest/1250/",
+    "location": "North Creek, NY",
+    "description": "Two-day Adirondack fall festival with foliage gondola rides, local artisans, seasonal food, and family activities at Gore Mountain."
   }
 ]
